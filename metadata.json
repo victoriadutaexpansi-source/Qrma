@@ -1,0 +1,6 @@
+{
+  "name": "KardioScan",
+  "description": "Dasbor pemantauan gelombang detak jantung EKG waktu nyata dan pemindai interaktif 15 organ tubuh serta struktur tulang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
